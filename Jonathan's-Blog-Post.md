@@ -5,6 +5,7 @@ https://medium.com/@jonathangjackson97/design-studio-development-blog-week-1-9c3
 https://medium.com/@jonathangjackson97/design-studio-development-blog-week-2-e9b216125964
 
 # Week 3
+https://medium.com/@jonathangjackson97/design-studio-development-blog-week-3-9c632a763004
 
 # Week 4
 
