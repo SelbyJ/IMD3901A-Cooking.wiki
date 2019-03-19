@@ -6,3 +6,5 @@ Milestone 5: https://leyaleealsaadiimd3901developmentblog.blogspot.com/2019/02/m
 Milestone 6: https://leyaleealsaadiimd3901developmentblog.blogspot.com/2019/03/mileston-6.html
 
 Milestone 7: https://leyaleealsaadiimd3901developmentblog.blogspot.com/2019/03/milestone-7.html
+
+Milestone 8: https://leyaleealsaadiimd3901developmentblog.blogspot.com/2019/03/milestone-8.html
